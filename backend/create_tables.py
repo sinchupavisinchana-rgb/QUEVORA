@@ -1,0 +1,8 @@
+
+from app.database.database import Base, engine
+from app.models.user import User
+
+Base.metadata.create_all(bind=engine)
+
+print("QUEVORA DATABASE TABLES CREATED SUCCESSFULLY!")
+print("USERS TABLE READY!")
